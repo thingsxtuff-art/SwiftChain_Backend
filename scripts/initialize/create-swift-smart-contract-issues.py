@@ -56,10 +56,8 @@ def create_issue(title, body, labels):
         method="POST"
     )
 
-    # Bypass Windows SSL certificate verification issues
+    # Use the platform's default certificate verification.
     ctx = ssl.create_default_context()
-    ctx.check_hostname = False
-    ctx.verify_mode = ssl.CERT_NONE
 
     for attempt in range(1, 4):
         try:

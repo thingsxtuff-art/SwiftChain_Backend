@@ -25,8 +25,6 @@ print(f"🔗 Issues URL   : https://github.com/{REPO}/issues")
 print("🚀 Starting issue creation...\n")
 
 ctx = ssl.create_default_context()
-ctx.check_hostname = False
-ctx.verify_mode    = ssl.CERT_NONE
 
 ISSUE_TEMPLATE = """## 📁 Implementation Directory
 `{directory}`
